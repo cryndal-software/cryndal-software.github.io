@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>/* Old app builds still open cryndal.pages.dev; send them to the real domain. */
+if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal.xyz" + location.pathname + location.search + location.hash);</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryndal PDF — scan, read, write and sign PDFs on your phone</title>
+<meta name="description" content="Cryndal PDF is a small Android app: scan paper with the camera, read and annotate PDFs, write new documents and sign files. Works offline, no cloud, no ads, MPL-2.0.">
+<meta name="author" content="Cryndal Software">
+<link rel="canonical" href="https://cryndal.xyz/pdf">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1020">
+<meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
+<meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
+<meta name="google-site-verification" content="r2kxWTT2sOm3ROXs5WUh9Q0NoA5BQBhtzo25QAd4a1s">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="stylesheet" href="assets/style.css?v=4">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cryndal">
+<meta property="og:title" content="Cryndal PDF — scan, read, write and sign PDFs">
+<meta property="og:description" content="Scan paper to crisp PDF, read and annotate files, write new documents and sign them. Works offline, no cloud upload, no ads.">
+<meta property="og:url" content="https://cryndal.xyz/pdf">
+<meta property="og:image" content="https://cryndal.xyz/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cryndal — big features in tiny Android apps">
+<meta name="twitter:image" content="https://cryndal.xyz/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Cryndal PDF",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "Android 5.0+",
+  "softwareVersion": "1.1",
+  "fileSize": "2.5MB",
+  "url": "https://cryndal.xyz/pdf",
+  "downloadUrl": "https://github.com/cryndal-software/cryndal-pdf/releases/download/v1.1/CryndalPDF-1.1.apk",
+  "codeRepository": "https://github.com/cryndal-software/cryndal-pdf",
+  "license": "https://www.mozilla.org/en-US/MPL/2.0/",
+  "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.xyz/" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Cryndal", "item": "https://cryndal.xyz/" },
+    { "@type": "ListItem", "position": 2, "name": "Apps", "item": "https://cryndal.xyz/#apps" },
+    { "@type": "ListItem", "position": 3, "name": "Cryndal PDF", "item": "https://cryndal.xyz/pdf" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-96.png" alt="" width="32" height="32">
+      Cryndal
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#apps">Apps</a>
+      <a href="download.html">Download</a>
+      <a href="index.html#why">Why Cryndal</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="gh" href="https://github.com/cryndal-software/cryndal-pdf" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        Source
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Cryndal</a> / Cryndal PDF</p>
+      <h1>Cryndal PDF</h1>
+      <p>Scan paper documents with your camera, read PDFs smoothly, write new documents from scratch, and annotate or sign any file. All offline, all on your phone.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="dl-box">
+        <img src="assets/pdf-icon.png" width="64" height="64" alt="" style="border-radius:16px" decoding="async" loading="lazy">
+        <div class="dl-text">
+          <h3>Version 1.1</h3>
+          <p>Android 5.0 and newer · 2.5 MB · MPL-2.0</p>
+          <p class="mono">CryndalPDF-1.1.apk</p>
+        </div>
+        <a class="btn btn-primary" href="/pdf/download" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+          Download APK
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Screens</p>
+        <h2>What it looks like</h2>
+      </div>
+      <div class="shots three gal">
+        <div class="shot"><img src="assets/shots/pdf-1.jpg" loading="lazy" alt="Home screen with scan, writer, open PDF and library"></div>
+        <div class="shot"><img src="assets/shots/pdf-2.jpg" loading="lazy" alt="Write PDF screen with document editor"></div>
+        <div class="shot"><img src="assets/shots/pdf-3.jpg" loading="lazy" alt="Settings and About screen with brand details and features"></div>
+        <div class="shot"><img src="assets/shots/pdf-4.jpg" loading="lazy" alt="Dark theme About screen"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Features</p>
+        <h2>One app, the whole PDF workflow</h2>
+        <p>One APK, no plugins, no subscriptions.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Scan paper to PDF</h3>
+          <ul>
+            <li>Use your phone camera to capture paper documents</li>
+            <li>Auto-detect edges and crop to the page</li>
+            <li>Adjust brightness and contrast before saving</li>
+            <li>Export a crisp multi-page PDF in seconds</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Read and annotate</h3>
+          <ul>
+            <li>Open any PDF from your phone or the file manager</li>
+            <li>Smooth scrolling and pinch-to-zoom</li>
+            <li>Highlight, underline and draw on pages</li>
+            <li>Add text notes and callouts</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Write new documents</h3>
+          <ul>
+            <li>Start from a blank page</li>
+            <li>Type text with a simple rich-text editor</li>
+            <li>Choose page size and orientation</li>
+            <li>Save as a fresh PDF file</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Sign and fill</h3>
+          <ul>
+            <li>Draw your signature with finger or stylus</li>
+            <li>Place it anywhere on the page</li>
+            <li>Fill forms by typing or writing</li>
+            <li>Save the signed copy</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Organize your library</h3>
+          <ul>
+            <li>All your PDFs in one place</li>
+            <li>Search by title and date</li>
+            <li>Filter scanned, written and imported files</li>
+            <li>Favourite the ones you reach for often</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Looks and privacy</h3>
+          <ul>
+            <li>Light, dark, or follow the system theme</li>
+            <li>No ads, no analytics, no account, no cloud</li>
+            <li>Files stay on your phone</li>
+            <li>The only outside call is the GitHub update check</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Updates</h3>
+          <ul>
+            <li>Looks for a newer release in the background on every launch</li>
+            <li>A dialog offers to download and install it</li>
+            <li>Installs over the old build; files and settings stay</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>About</h3>
+          <ul>
+            <li>Version and build number in the About screen</li>
+            <li>Full feature list with descriptions</li>
+            <li>Cryndal Software brand details</li>
+            <li>Link to the GitHub repository</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <div class="sec-head">
+        <p class="eyebrow">Install</p>
+        <h2>From download to open</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Get the file</h3>
+          <p>Tap Download APK, then the download button on the next page; <code>CryndalPDF-1.1.apk</code> saves straight from GitHub.</p>
+        </div>
+        <div class="step">
+          <h3>Allow the source</h3>
+          <p>Android warns about installs from outside the Play Store. Allow it for the app you downloaded with.</p>
+        </div>
+        <div class="step">
+          <h3>Grant camera access</h3>
+          <p>Open Cryndal PDF and allow camera access so the scanner can capture documents.</p>
+        </div>
+      </div>
+
+      <div class="prose" style="margin-top:34px">
+        <h2>Requirements</h2>
+        <ul>
+          <li>Android 5.0 (API 21) or newer</li>
+          <li>Camera permission for scanning</li>
+          <li>Internet access for the background update check (optional)</li>
+        </ul>
+
+        <h2>Licence and source</h2>
+        <p>Cryndal PDF is released under the Mozilla Public License 2.0. The source and the issue tracker are in <a href="https://github.com/cryndal-software/cryndal-pdf" rel="noopener">cryndal-software/cryndal-pdf</a>; it is a Kotlin and Compose project built with Gradle. Every source file carries the MPL header.</p>
+
+        <h2>Known limits</h2>
+        <ul>
+          <li>PDF rendering uses the Android system PDF engine, available on Android 5.0 and newer</li>
+          <li>Very large PDFs (hundreds of pages) may take a few seconds to open</li>
+          <li>Some scanned PDFs with unusual color profiles render slightly differently</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo-96.png" alt="" width="32" height="32">
+          Cryndal
+        </a>
+        <p>Small, fast Android apps from Cryndal Software. Free to download, open source where it can be.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Apps</h4>
+        <a href="browser.html">Cryndal Browser</a>
+        <a href="files.html">Cryndal Files</a>
+        <a href="pdf.html">Cryndal PDF</a>
+        <a href="https://github.com/cryndal-software?tab=repositories" rel="noopener">All repositories</a>
+      </div>
+      <div class="foot-col">
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/cryndal-software/cryndal-pdf/releases" rel="noopener">All releases</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:contact.cryndal@gmail.com">contact.cryndal@gmail.com</a>
+        <a href="report.html">Report a bug</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Cryndal Software</span>
+      <span>Built without trackers. Hosted on Cloudflare Pages.</span>
+    </div>
+  </div>
+</footer>
+</body>
+<script src="assets/gallery.js?v=3" defer></script>
+</html>

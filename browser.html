@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>/* Old app builds still open cryndal.pages.dev; send them to the real domain. */
+if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal.xyz" + location.pathname + location.search + location.hash);</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryndal Browser · AI Browser: Android browser with a built-in AI assistant</title>
+<meta name="description" content="Cryndal Browser is a free, open source Android browser with a built-in AI assistant that can see the page you are reading, a media detector that lists every video and audio file on a page, YouTube and media download up to 1080p, its own video player, tabs with live previews, ad blocking, dark mode, English and Bengali, Material You theming, and encrypted backup. No ads, no account, no tracking.">
+<link rel="canonical" href="https://cryndal.xyz/browser">
+<link rel="alternate" hreflang="en" href="https://cryndal.xyz/browser">
+<link rel="alternate" hreflang="bn" href="https://cryndal.xyz/bn">
+<link rel="alternate" hreflang="x-default" href="https://cryndal.xyz/browser">
+<meta name="theme-color" content="#0b1020">
+<meta name="author" content="Cryndal Software">
+<meta name="keywords" content="Cryndal Browser, Cryndal, Android browser, AI browser, browser with AI assistant, media detector, YouTube downloader, YouTube video download, 1080p download, video downloader Android, Bengali browser, বাংলা ব্রাউজার, open source browser, MPL-2.0, APK download">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cryndal Browser">
+<meta property="og:title" content="Cryndal Browser · AI Browser: Android browser with a built-in AI assistant">
+<meta property="og:description" content="Free, open source Android browser with an AI assistant that sees the page, a media detector for every video and audio file, YouTube and media download up to 1080p, built-in video player, tabs with live previews, ad blocking, dark mode, English and Bengali. No ads, no account, no tracking.">
+<meta property="og:url" content="https://cryndal.xyz/browser">
+
+<meta property="og:image" content="https://cryndal.xyz/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cryndal — big features in tiny Android apps">
+<meta name="twitter:image" content="https://cryndal.xyz/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cryndal Browser · AI Browser: Android browser with a built-in AI assistant">
+<meta name="twitter:description" content="Free and open source. Built-in AI assistant, media detector, YouTube 1080p downloads, video player, tabs with live previews, ad blocking, dark mode. No ads, no account, no tracking.">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<meta name="application-name" content="Cryndal Browser">
+<meta name="apple-mobile-web-app-title" content="Cryndal Browser">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://cryndal.xyz/browser#website",
+  "name": "Cryndal Browser",
+  "alternateName": "Cryndal AI Browser",
+  "url": "https://cryndal.xyz/browser",
+  "inLanguage": ["en", "bn"],
+  "publisher": { "@id": "https://cryndal.xyz/browser#org" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://cryndal.xyz/browser#org",
+  "name": "Cryndal Browser",
+  "url": "https://cryndal.xyz/browser",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://cryndal.xyz/assets/logo.png",
+    "width": 512,
+    "height": 512
+  },
+  "sameAs": [
+    "https://github.com/cryndal-software/cryndal-browser"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Cryndal Browser",
+  "applicationCategory": "BrowserApplication",
+  "applicationSubCategory": "Web browser",
+  "operatingSystem": "Android 5.0 and newer",
+  "softwareVersion": "3.0",
+  "fileSize": "2.9MB",
+  "inLanguage": ["en", "bn"],
+  "description": "A free, open source Android browser with a built-in AI assistant that can see the page you are reading, a media detector that lists every video and audio file on a page, YouTube and media download up to 1080p, its own video player, tabs with live previews, ad and tracker blocking, dark mode, English and Bengali, Material You theming, encrypted backup and restore, and a password vault behind the phone lock. Pages are drawn by the Android System WebView, so the app stays small.",
+  "featureList": ["AI assistant with 72 providers, your own API key, model picker, thinking level, chat history, attachments, page context, prompt chips, AI search", "Media detector per site listing every video, audio file and photo with play and download buttons", "Tab grid with live previews, filter box, close all, reopen closed tab, no tab limit", "Built-in video player: fit, fill, speed, audio tracks, software decoding", "YouTube and media download up to 1080p, size shown before download, background downloads", "Browser tools: auto-scroll, eye-care filter, reader mode, play in player, page screenshot, print/PDF, extract links", "Site panel: encrypted connection, ads and trackers blocked counter, block ads, JavaScript, images, desktop site, reader mode, view source, save offline, clear site cookies, copy link", "Read aloud, scan QR code, network log, resource sniffer, user-agent switch, find in page, orientation lock, text size, add to home screen, customise menu and bottom bar", "Saved pages, history, bookmarks, incognito tabs, password vault behind phone lock with autofill, encrypted full backup and restore, profile name and avatar, Material You theming, English and Bengali, 4200+ ad and tracker host rules"],
+  "url": "https://cryndal.xyz/browser",
+  "downloadUrl": "https://github.com/cryndal-software/cryndal-browser/releases/download/v3.0/CryndalBrowser-3.0.apk",
+  "installUrl": "https://cryndal.xyz/browser/download",
+  "screenshot": [
+    "https://cryndal.xyz/assets/shots/1.jpg",
+    "https://cryndal.xyz/assets/shots/2.jpg",
+    "https://cryndal.xyz/assets/shots/3.jpg",
+    "https://cryndal.xyz/assets/shots/4.jpg",
+    "https://cryndal.xyz/assets/shots/5.jpg",
+    "https://cryndal.xyz/assets/shots/6.jpg",
+    "https://cryndal.xyz/assets/shots/7.jpg",
+    "https://cryndal.xyz/assets/shots/8.jpg",
+    "https://cryndal.xyz/assets/shots/9.jpg",
+    "https://cryndal.xyz/assets/shots/10.jpg"
+  ],
+  "softwareHelp": "https://github.com/cryndal-software/cryndal-browser#readme",
+  "license": "https://mozilla.org/MPL/2.0/",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.xyz/" },
+  "sameAs": ["https://github.com/cryndal-software/cryndal-browser"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Is Cryndal Browser free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The app is free to download and use, with no ads, no subscription and no account. The source code is published under the Mozilla Public License 2.0." } },
+    { "@type": "Question", "name": "How big is the app?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The APK is about 2.9 MB. Cryndal does not ship a browser engine; pages are rendered by the Android System WebView that is already installed on the phone, so the app stays small and inherits engine security updates. The video player is ExoPlayer, which accounts for about 2 MB of that size." } },
+    { "@type": "Question", "name": "Does it block ads?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It blocks requests to known advertising and tracking hosts such as doubleclick, googleadservices, taboola, outbrain and adsterra. The list is updated with the app, and blocking happens before the request leaves the phone." } },
+    { "@type": "Question", "name": "Can I use it in Bengali?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The interface is English by default and a complete Bengali translation is one tap away in Settings. English pages can also be translated to Bengali, off by default." } },
+    { "@type": "Question", "name": "Can I download YouTube videos with it?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. On a YouTube video page the download button lists the available qualities with file sizes, up to 1080p. High qualities are delivered as separate picture and sound tracks and are joined into one MP4 on the phone, so the file plays in any gallery or video app. No second app, account or converter site is needed." } },
+    { "@type": "Question", "name": "Does it download video and audio from other sites?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The browser scans the page for MP4, WebM, MKV, MP3, M4A, AAC, OGG and WAV files and puts them in the same download list, along with PDF, ZIP and APK links. Downloads run in the notification bar, so you can keep browsing." } },
+    { "@type": "Question", "name": "Which Android versions are supported?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Android 5.0 and newer. Updates install over the previous version and keep your bookmarks, history and settings." } }
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="assets/style.css?v=4">
+<style>
+:root{ --bg:#0b1020; --sky:#111a2e; }
+body{background:var(--bg);color:var(--text);font-family:var(--font)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+.hero{background:radial-gradient(900px 420px at 20% -10%,#17376b 0%,#0d1830 55%,#0b1020 100%);
+  color:#fff;padding:64px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:44px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 14px;letter-spacing:-1px}
+.hero p.lead{margin:0 0 26px;font-size:18px;color:#b9c8e6;max-width:34em}
+.hero .tag{display:inline-block;font-size:13px;letter-spacing:.4px;text-transform:uppercase;
+  color:#8fb0e0;border:1px solid #2b4470;border-radius:999px;padding:5px 12px;margin-bottom:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px}
+.btn.primary{background:var(--grad);color:#06101f}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border:1px solid #2b4470;color:var(--text)}
+.btn.ghost:hover{background:#122245}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14px;color:#8fb0e0}
+.hero .appicon{width:200px;height:200px;border-radius:44px;justify-self:center;
+  box-shadow:0 24px 60px rgba(0,0,0,.55)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .appicon{width:150px;height:150px;border-radius:34px;order:-1}}
+
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{font-size:clamp(23px,3.4vw,30px);margin:0 0 10px;letter-spacing:-.5px}
+h3{font-size:17px;margin:0 0 6px}
+p.sub{color:var(--muted);margin:0 0 34px;max-width:44em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:820px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;background:var(--panel)}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.card .k{font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:4px 0 6px;align-items:start;max-width:620px;margin:0 auto}
+.shots figure{margin:0;min-width:0}
+.shots a{display:block;background:#05080f;border:1px solid var(--line);border-radius:14px;padding:4px;cursor:zoom-in}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:9 / 20;object-fit:cover;border-radius:10px}
+.shots figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:6px;line-height:1.35}
+@media(max-width:560px){
+  .shots{gap:8px;max-width:none}
+  .shots a{border-radius:11px;padding:3px}
+  .shots img{border-radius:8px}
+  .shots figcaption{font-size:10.5px;margin-top:4px}
+}
+
+/* full size picture viewer */
+.lightbox{position:fixed;inset:0;z-index:200;display:none;place-items:center;padding:16px;background:rgba(4,8,18,.94)}
+.lightbox.on{display:grid}
+.lightbox img{max-width:min(94vw,520px);max-height:82vh;width:auto;height:auto;border-radius:14px;border:1px solid #2b3a5a;background:#05080f}
+.lightbox button{position:absolute;display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid #31425f;background:rgba(11,16,32,.85);color:#e8eefc;font-size:24px;line-height:1;cursor:pointer}
+.lb-prev{left:8px;top:50%;transform:translateY(-50%)}
+.lb-next{right:8px;top:50%;transform:translateY(-50%)}
+.lb-close{top:10px;right:10px;font-size:26px}
+.lb-count{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:13px;color:#8fa3c4}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+ul.clean{margin:0;padding-left:20px;color:var(--muted)}
+ul.clean li{margin:7px 0}
+
+ol.steps{margin:0;padding-left:22px}
+ol.steps li{margin:12px 0}
+
+.note{background:var(--panel-2);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.note h3{margin-top:0}
+.note p{margin:6px 0;color:var(--muted)}
+
+.faq details{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px;background:var(--panel)}
+.faq summary{cursor:pointer;font-weight:600;font-size:15.5px}
+.faq p{margin:10px 0 0;color:var(--muted)}
+
+.bn{direction:ltr}
+</style>
+<meta name="google-site-verification" content="r2kxWTT2sOm3ROXs5WUh9Q0NoA5BQBhtzo25QAd4a1s">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://cryndal.xyz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cryndal Browser",
+      "item": "https://cryndal.xyz/browser"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-96.png" alt="" width="32" height="32">
+      Cryndal
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#apps">Apps</a>
+      <a href="download.html">Download</a>
+      <a href="index.html#why">Why Cryndal</a>
+      <a href="bn">বাংলা</a>
+      <a href="about.html">About</a>
+      <a class="gh" href="https://github.com/cryndal-software/cryndal-browser" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        Source
+      </a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="main">
+  <div class="wrap">
+    <div>
+      <span class="tag">Free · Open source · Android</span>
+      <h1>Cryndal Browser · AI Browser: an Android browser with a built-in AI assistant</h1>
+      <p class="lead">Cryndal Browser is a free, open source Android browser with an AI assistant that can see the page you are reading, a media detector that lists every video and audio file on a page, YouTube and media download up to 1080p, its own video player, tabs with live previews, ad blocking, dark mode, English and Bengali, Material You theming, and encrypted backup. No ads, no tracking, no account.</p>
+      <div class="btns">
+        <a class="btn primary" href="/browser/download">Download the APK</a>
+        <a class="btn ghost" href="https://github.com/cryndal-software/cryndal-browser">Source code</a>
+      </div>
+      <p class="meta" style="margin:14px 0 0;font-size:14px;color:#9dc0f5">Version 3.0 · 2.9 MB · released 10 December 2026 · <a href="/browser/download" style="color:#dbe8ff">all download details</a></p>
+      <div class="facts">
+        <span>Android 5.0+</span><span>2.9 MB</span><span>MPL-2.0</span><span>Video player</span><span>YouTube 1080p</span><span>No ads · No trackers</span>
+      </div>
+    </div>
+    <img class="appicon" src="assets/appicon-400.png" alt="Cryndal Browser app icon" width="200" height="200" decoding="async">
+  </div>
+</div>
+
+<section id="screenshots">
+  <div class="wrap">
+    <h2>What it looks like</h2>
+    <p class="sub">A start page with your favourite sites, tabs shown as a grid of page
+      previews, a bottom menu within thumb reach, and settings that are only one screen deep.
+      Tap a picture to see it full size, then swipe left or right for the next one.</p>
+    <div class="shots three gal">
+      <figure><a href="assets/shots/1.jpg"><img src="assets/shots/1.jpg" alt="Cryndal Browser start page with AI search box, search engine chips, quick links and recent visits" width="420" height="933" loading="lazy"></a><figcaption>Start page</figcaption></figure>
+      <figure><a href="assets/shots/2.jpg"><img src="assets/shots/2.jpg" alt="Tab grid showing every open tab as a preview card, a filter box, close all and a private tab button" width="420" height="933" loading="lazy"></a><figcaption>Tab grid</figcaption></figure>
+      <figure><a href="assets/shots/3.jpg"><img src="assets/shots/3.jpg" alt="Browser menu with AI assistant, night mode, bookmarks, history, downloads, incognito, browser tools and settings" width="420" height="933" loading="lazy"></a><figcaption>Menu</figcaption></figure>
+      <figure><a href="assets/shots/4.jpg"><img src="assets/shots/4.jpg" alt="Browser tools list with auto-scroll, eye-care filter, reader mode, play in player, page screenshot and print" width="420" height="933" loading="lazy"></a><figcaption>Browser tools</figcaption></figure>
+      <figure><a href="assets/shots/5.jpg"><img src="assets/shots/5.jpg" alt="Site panel showing an encrypted connection, ads and trackers blocked, block ads, JavaScript, images and desktop site switches" width="420" height="933" loading="lazy"></a><figcaption>Site panel</figcaption></figure>
+      <figure><a href="assets/shots/6.jpg"><img src="assets/shots/6.jpg" alt="AI assistant answering a question about the page being read, with prompt chips and a thinking process panel" width="420" height="933" loading="lazy"></a><figcaption>AI assistant</figcaption></figure>
+      <figure><a href="assets/shots/7.jpg"><img src="assets/shots/7.jpg" alt="AI assistant setup screen to choose one of 72 providers, paste an API key, pick a model and a thinking level" width="420" height="933" loading="lazy"></a><figcaption>AI setup</figcaption></figure>
+      <figure><a href="assets/shots/8.jpg"><img src="assets/shots/8.jpg" alt="Website media panel listing every video, audio file and photo on a page with play and download buttons" width="420" height="933" loading="lazy"></a><figcaption>Website media</figcaption></figure>
+      <figure><a href="assets/shots/9.jpg"><img src="assets/shots/9.jpg" alt="Video download dialog listing 1080p, 720p, 480p and 360p with the file size of each" width="420" height="933" loading="lazy"></a><figcaption>Video download</figcaption></figure>
+      <figure><a href="assets/shots/10.jpg"><img src="assets/shots/10.jpg" alt="About screen with the app version, update check, website, source code and license" width="420" height="933" loading="lazy"></a><figcaption>About</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="player">
+  <div class="wrap">
+    <h2>Watch it in the browser, not in a second app</h2>
+    <p class="sub">Press play on a video in a page and the app's own player
+      takes over, with real controls instead of the small box the site gives you. The videos
+      you downloaded open in the same player when you tap them in the download list.</p>
+    <div class="grid">
+      <div class="card"><div class="k">Player</div><h3>Almost every format</h3>
+        <p>Powered by ExoPlayer, the engine behind most Android video apps. MP4, WebM, MKV,
+          MOV, MP3, M4A, HLS (.m3u8) and DASH (.mpd) all play, and a video that stalls on your
+          chipset can be switched to software decoding while it runs.</p></div>
+      <div class="card"><div class="k">Gestures</div><h3>Swipe to control</h3>
+        <p>Swipe up or down on the left half for brightness, on the right half for volume, and
+          sideways to scrub through the video. A small readout shows the value you are setting.</p></div>
+      <div class="card"><div class="k">Controls</div><h3>Fit, Fill, speed, audio</h3>
+        <p>Fit, Fill and Stretch aspect ratios; 0.5x to 2x speed; a picker for videos with more
+          than one audio language; mute; ten-second jumps; and a seek bar that shows how much is
+          buffered.</p></div>
+      <div class="card"><div class="k">Hidden video</div><h3>Blob streams still play</h3>
+        <p>Sites often hide the real video address behind a blob link. The browser watches the
+          media requests the page makes and hands the real stream to the player, so those videos
+          play too.</p></div>
+    </div>
+    <p class="sub" style="margin-top:26px">Copy-protected streams such as Netflix and Prime Video
+      stay in the page, because the app is not allowed to decode them.</p>
+  </div>
+</section>
+
+<section id="downloads">
+  <div class="wrap">
+    <h2>Download video and audio from the page</h2>
+    <p class="sub">The downloader is part of the browser. No second app, no account, no converter
+      site, no copy-paste of links.</p>
+    <div class="grid">
+      <div class="card"><div class="k">YouTube</div><h3>Up to 1080p</h3>
+        <p>On a YouTube video page one tap lists the qualities with their file sizes, up to 1080p.
+          High qualities arrive as separate picture and sound tracks and are joined on the phone,
+          so you get one MP4 that plays in any gallery or video app.</p></div>
+      <div class="card"><div class="k">Other sites</div><h3>Video, audio, files</h3>
+        <p>MP4, WebM, MKV, MP3, M4A, AAC, OGG and WAV files found on the page go to the same
+          list, together with PDF, ZIP and APK links.</p></div>
+      <div class="card"><div class="k">Quality</div><h3>Size before you start</h3>
+        <p>Every quality is listed with its file size, so you pick 1080p, 720p, 480p or 360p
+          knowing what it costs. The finished file keeps a normal name and lands in your
+          Downloads folder.</p></div>
+      <div class="card"><div class="k">While it runs</div><h3>Keeps going</h3>
+        <p>Progress, speed and cancel sit in the notification bar. You can keep browsing, switch
+          tabs or leave the app while a file finishes.</p></div>
+    </div>
+    <p class="sub" style="margin-top:26px">Download only what you have the right to keep. YouTube's
+      terms allow watching, not redistribution, so use the downloader for personal copies where
+      the law in your country allows it.</p>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <h2>An AI assistant that can see the page</h2>
+    <p class="sub">The assistant runs on your choice of 72 providers. You bring your own API key. Nothing is sent anywhere except to the provider you pick.</p>
+    <div class="grid">
+      <div class="card"><div class="k">Any model</div><h3>72 providers, your key</h3>
+        <p>OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, DeepSeek, Groq-style gateways and more. Paste your key, pick a model and a thinking level. The key stays on your phone.</p></div>
+      <div class="card"><div class="k">The page as context</div><h3>Ask about what you are reading</h3>
+        <p>Turn on page context and the assistant sees the page you have open. Prompt chips: summarise page, key points, explain simply, translate.</p></div>
+      <div class="card"><div class="k">Files and photos</div><h3>Attach images or documents</h3>
+        <p>Add photos or files to the chat. The assistant reads them and answers questions about their content.</p></div>
+      <div class="card"><div class="k">AI search</div><h3>Ask from the start page</h3>
+        <p>An AI search box on the start page lets you ask a question before you even open a site.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Small app, complete browser</h2>
+    <p class="sub">Everything below is in the free build. No feature is locked, nothing asks for an account.</p>
+    <div class="grid">
+      <div class="card"><div class="k">AI assistant</div><h3>Built-in AI with 72 providers</h3>
+        <p>Choose from OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, DeepSeek and more. Bring your own API key, pick a model and thinking level. Chat history, attachments, page context, prompt chips, AI search on the start page. Your key stays on your phone.</p></div>
+      <div class="card"><div class="k">Media detector</div><h3>List every video, audio and photo on a page</h3>
+        <p>Per-site panel shows all media found on the page with play and download buttons for each item.</p></div>
+      <div class="card"><div class="k">Tab grid</div><h3>Live previews, filter, close all, reopen closed</h3>
+        <p>Every open tab shows as a preview card. A filter box finds tabs by title. Close all tabs with one tap. Reopen the last closed tab. No tab limit.</p></div>
+      <div class="card"><div class="k">Read aloud</div><h3>Page text spoken out loud</h3>
+        <p>Tap read aloud and the browser speaks the page content. Works in English, Bengali and other languages.</p></div>
+      <div class="card"><div class="k">QR scan</div><h3>Scan QR codes from the menu</h3>
+        <p>Open the camera, point at a QR code, and the browser opens the link or copies the text.</p></div>
+      <div class="card"><div class="k">Network log</div><h3>See every request the page makes</h3>
+        <p>A live log of all network requests with status, type, size and timing. Filter by domain or resource type.</p></div>
+      <div class="card"><div class="k">Resource sniffer</div><h3>Videos, audio, images, files, scripts</h3>
+        <p>Lists every resource loaded by the page grouped by type. Tap to open or download.</p></div>
+      <div class="card"><div class="k">Eye care</div><h3>Blue-light filter for reading at night</h3>
+        <p>A warm colour overlay reduces blue light. Adjust intensity from the browser tools panel.</p></div>
+      <div class="card"><div class="k">Auto-scroll</div><h3>Hands-free reading</h3>
+        <p>Set a scroll speed and the page moves on its own. Tap to pause, swipe to adjust.</p></div>
+      <div class="card"><div class="k">Page screenshot</div><h3>Capture the full page or visible area</h3>
+        <p>Save a PNG of the whole page or just what you see. Share or save to the gallery.</p></div>
+      <div class="card"><div class="k">Saved pages</div><h3>Offline copies of pages you want to keep</h3>
+        <p>Save a page with one tap. Read it later without a connection. Managed in the menu.</p></div>
+      <div class="card"><div class="k">View source</div><h3>See the page HTML</h3>
+        <p>Open the source of any page from the site panel. Search within the source.</p></div>
+      <div class="card"><div class="k">Orientation lock</div><h3>Lock portrait or landscape</h3>
+        <p>Keep the browser in the orientation you want, regardless of how you hold the phone.</p></div>
+      <div class="card"><div class="k">User agent</div><h3>Switch between mobile and desktop</h3>
+        <p>Choose a desktop user agent to get the full site, or stay on mobile. Per-site or global.</p></div>
+      <div class="card"><div class="k">Customise menu</div><h3>Reorder, add or remove bottom-bar items</h3>
+        <p>Drag to reorder the bottom bar and the menu. Show only the tools you use.</p></div>
+      <div class="card"><div class="k">Translate</div><h3>Pages translate automatically</h3>
+        <p>As each page opens it is translated as long as auto translate is on. Turn it off and a translate pill appears on pages in other languages. All Google languages are supported.</p></div>
+      <div class="card"><div class="k">Theme</div><h3>Material You</h3>
+        <p>On Android 12+ the whole browser adopts your phone's Material You palette. The accent and background colors follow your wallpaper. Older phones use the brand colors.</p></div>
+      <div class="card"><div class="k">Privacy</div><h3>Ad and tracker blocking</h3>
+        <p>Known advertising and tracking hosts are blocked before they load. 4200+ host rules. No analytics, no telemetry, no advertising SDK.</p></div>
+      <div class="card"><div class="k">Passwords</div><h3>Saved passwords, filled in one tap</h3>
+        <p>Log in once and the browser offers to keep the password. Next time a small bar appears on the login page and fills both boxes. Nothing leaves the phone.</p></div>
+      <div class="card"><div class="k">Password vault</div><h3>Behind your phone lock</h3>
+        <p>The list sits in Settings and asks for your PIN, pattern, password or fingerprint before it opens. Entries are encrypted on the device with a key that stays in the Android Keystore.</p></div>
+      <div class="card"><div class="k">Backup</div><h3>Encrypted backup and restore</h3>
+        <p>Take a passphrase-protected backup of settings, bookmarks, history, favourites, profile and password vault. Restore it on a new phone.</p></div>
+      <div class="card"><div class="k">Display</div><h3>Highest refresh rate</h3>
+        <p>A switch in Settings asks the screen for its highest rate, up to 120 Hz, so scrolling and the menu animation run smoother on phones that have it.</p></div>
+      <div class="card"><div class="k">Reading</div><h3>Dark mode that works</h3>
+        <p>Follow the system, stay light, stay dark, or force every page dark. Sites with their own dark theme keep it.</p></div>
+      <div class="card"><div class="k">Language</div><h3>English and Bengali</h3>
+        <p>English interface by default, a full Bengali interface one tap away, plus optional translation of English pages.</p></div>
+      <div class="card"><div class="k">Downloads</div><h3>Built-in download list</h3>
+        <p>YouTube video, page media and ordinary files in one screen, with progress, speed and cancel. Everything lands in the phone's normal Downloads folder.</p></div>
+      <div class="card"><div class="k">Download manager</div><h3>Use the app you like</h3>
+        <p>When a file downloads, choose the built-in downloader or an app you already have such as ADM. The choice can be remembered, and changed later in Settings.</p></div>
+      <div class="card"><div class="k">Search</div><h3>Live suggestions</h3>
+        <p>Suggestions from your search engine, plus matches from your own history and bookmarks.</p></div>
+      <div class="card"><div class="k">Tools</div><h3>Find, print, share, screenshot, extract links</h3>
+        <p>Find in page, print, share a page, copy a link, desktop site mode, page screenshot, extract all links, and a default-browser shortcut.</p></div>
+      <div class="card"><div class="k">Links</div><h3>Press and hold a link</h3>
+        <p>A long press brings up copy link, copy link text, share, open in a new tab, download, add to home, and play in the player when the link points at a video.</p></div>
+      <div class="card"><div class="k">Tabs</div><h3>Links open in a new tab</h3>
+        <p>On by default, so an advert or a popup cannot take over the page you are reading and the back button keeps your place.</p></div>
+      <div class="card"><div class="k">Updates</div><h3>In-app update check</h3>
+        <p>The app checks its GitHub releases and points you at the new build. Nothing installs without your tap.</p></div>
+      <div class="card"><div class="k">Size</div><h3>Still small</h3>
+        <p>No second copy of Chromium. Pages are drawn by the Android System WebView already on your phone, so 2.9 MB covers the whole app including the video player.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why-small">
+  <div class="wrap split">
+    <div>
+      <h2>Why it is so small</h2>
+      <p>Cryndal does not carry a browser engine. It uses the Android System WebView that ships
+        with your phone and updates through the Play Store. That is why the whole app is 2.9 MB
+        instead of a hundred megabytes, and why engine security fixes arrive without an app update.</p>
+      <p>The engine receives security fixes through the Play Store, so the browser stays
+        current without waiting for a new app build.</p>
+    </div>
+    <div class="note">
+      <h3>Open source, built in the open</h3>
+      <p>The full source is on GitHub under the Mozilla Public License 2.0. You can read it,
+        build it, change it and ship your own version.</p>
+      <p>The name, the icon and the banner are brand assets and are not part of that licence.
+        Forks are asked to use their own name and icon.</p>
+      <p><a href="https://github.com/cryndal-software/cryndal-browser/blob/main/TRADEMARK.md">Read the brand policy</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>Install in three steps</h2>
+    <p class="sub">No store account needed. 3.0 is a new app with a new package name, so
+      uninstall Skyble Browser or Cryndal Browser 2.x before installing it; updates from 3.0 onward then install
+      straight over it.</p>
+    <ol class="steps">
+      <li>Open the <a href="/browser/download">download page</a> and tap
+        <strong>Download CryndalBrowser-3.0.apk</strong>.</li>
+      <li>Open the file. If Android asks, allow installs from your browser or file manager.</li>
+      <li>Tap Install. Open the app, then set it as your default browser from the menu if you want.</li>
+    </ol>
+    <p class="sub" style="margin-top:26px">Coming from an older version? Open Profile → Backup in the old
+      app and save a backup file, uninstall it, install 3.0, then use Profile → Restore backup.</p>
+    <p class="sub" style="margin-top:26px">Needs Android 5.0 or newer. Tested on Android 13 and 14.</p>
+  </div>
+</section>
+
+<section id="official">
+  <div class="wrap">
+    <h2>Where to get the official build</h2>
+    <p class="sub">Every release is published on GitHub with the APK attached, and the same file is
+      linked from the <a href="/browser/download">download page</a> on this site. The current release is
+      <a href="https://github.com/cryndal-software/cryndal-browser/releases/tag/v3.0">v3.0</a> with the
+      direct APK at <code>CryndalBrowser-3.0.apk</code> (2.9 MB, SHA-256 <code>1318aa304f0da6b6a07983d54ae64acd7647a4fb2abb14ac349d3295633ef112</code>).</p>
+    <div class="grid">
+      <div class="card"><div class="k">Source</div><h3>GitHub Releases</h3>
+        <p>The release page lists every version with its APK, release notes and date. The newest
+          build sits at the top.</p></div>
+      <div class="card"><div class="k">Check</div><h3>Version and SHA-256</h3>
+        <p>The download page shows the exact version, file size and SHA-256 of the current APK,
+          so you can confirm a copy is unchanged.</p></div>
+      <div class="card"><div class="k">Copies</div><h3>Other download sites</h3>
+        <p>APK sites copy the release and sometimes keep an old build. The version in the file
+          name tells you which one you have.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="bn" class="bn">
+  <div class="wrap">
+    <h2>বাংলায় ক্রিন্ডাল ব্রাউজার</h2>
+    <p class="sub">অ্যান্ড্রয়েডের জন্য হালকা ও দ্রুত ব্রাউজার। পুরো অ্যাপ ২.৯ মেগাবাইট, বাংলা ইন্টারফেস,
+      ট্যাব, বিজ্ঞাপন ব্লকার, ডাউনলোড ও রাতের মোড সব বিনামূল্যে। কোনো বিজ্ঞাপন নেই,
+      কোনো ট্র্যাকিং নেই, অ্যাকাউন্টও লাগে না।</p>
+    <p class="sub">বিল্ট-ইন AI অ্যাসিস্ট্যান্ট পেজটি পড়ে এবং আপনার প্রশ্নের জবাব দেয়। ৭২টি প্রোভাইডার, আপনার নিজস্ব API কী, মডেল বেছে নিন, চ্যাট ইতিহাস, ছবি বা ফাইল যোগ করুন, প্রম্প্ট চিপস (সারাংশ, মূল পয়েন্ট, সহজ ব্যাখ্যা, অনুবাদ), স্টার্ট পেজে AI সার্চ বক্স।</p>
+    <p class="sub">ইউটিউবের ভিডিও ব্রাউজারের ভেতর থেকেই নামানো যায়, ১০৮০p পর্যন্ত, সাধারণ MP4
+      ফাইল হিসেবে। অন্য সাইটের ভিডিও, অডিও আর ফাইলও একই ডাউনলোড তালিকায় আসে।</p>
+    <p class="sub">ইনস্টল করতে উপরের <strong>Download the APK</strong> বাটনে চাপো, ফাইলটি খুলে
+      Install দাও। সেটিংস থেকে ভাষা বাংলা করে নিতে পারবে।</p>
+    <p class="sub">পেজ অনুবাদ: অটো অনুবাদ চালু থাকলে ইংরেজি ছাড়া যেকোনো পেজ খোলার সাথে সাথেই
+      বাংলায় অনূদিত হয়ে যায়। বন্ধ থাকলে নিচে "অনুবাদ" বোতাম দেখায়, আর প্রতিটি পেজের
+      মূল লেখা এক চাপে ফিরিয়ে আনা যায়।</p>
+    <p class="sub">Material You: Android 12 ও তার পরের ফোনে ব্রাউজারের রঙ ফোনের ওয়ালপেপারের
+      রঙের সাথে মিলে যায়।</p>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <h2>Questions people ask</h2>
+    <details><summary>Is Cryndal Browser free?</summary>
+      <p>Yes. No ads, no subscription, no account. The source code is published under the Mozilla Public License 2.0.</p></details>
+    <details><summary>How big is the app?</summary>
+      <p>About 2.9 MB. There is no bundled browser engine; pages are drawn by the Android System WebView already installed on the phone. About 2 MB of the download is the video player.</p></details>
+    <details><summary>Does it block ads?</summary>
+      <p>It blocks requests to known advertising and tracking hosts such as doubleclick, googleadservices, taboola, outbrain and adsterra. The list is updated with the app, and blocking happens before the request leaves the phone.</p></details>
+    <details><summary>Can I use it in Bengali?</summary>
+      <p>Yes. The interface is English by default and the Bengali translation is one tap away in Settings. English pages can also be translated to Bengali, off by default.</p></details>
+    <details><summary>Can I download YouTube videos with it?</summary>
+      <p>Yes. Open the video, tap the download button and pick a quality, up to 1080p. High
+        qualities are delivered as separate picture and sound tracks, which the app joins into one
+        MP4 on the phone. No second app, account or converter site is involved.</p></details>
+    <details><summary>Does it download video and audio from other sites?</summary>
+      <p>Yes. The browser looks for MP4, WebM, MKV, MP3, M4A, AAC, OGG and WAV files on the page
+        and puts them in the same download list, along with PDF, ZIP and APK links.</p></details>
+    <details><summary>Which Android versions are supported?</summary>
+      <p>Android 5.0 and newer. Updates install over the previous version and keep your bookmarks, history and settings.</p></details>
+    <details><summary>Where do I report a bug?</summary>
+      <p>Open an issue on <a href="https://github.com/cryndal-software/cryndal-browser/issues">GitHub</a>. Say what you did, what you expected and what happened.</p></details>
+  </div>
+</section>
+
+<section id="changelog">
+  <div class="wrap">
+    <h2>What changed</h2>
+    <p class="sub">Short notes for each release. The <a href="https://github.com/cryndal-software/cryndal-browser/releases">releases page</a> has every build with its checksum.</p>
+
+    <h3 style="margin-top:26px">3.0 — 10 December 2026</h3>
+    <ul class="clean">
+      <li>Rewritten in Kotlin and Jetpack Compose. Package <code>com.cryndal.browser</code>, version code 301, signed with the Cryndal key.</li>
+      <li>Built-in AI assistant: 72 providers (OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, DeepSeek and more), your own API key, model picker, thinking level, chat history, attachments (photos and files), optional page context, prompt chips (summarise page, key points, explain simply, translate), AI search box on the start page.</li>
+      <li>Media detector per site: lists every video, audio file and photo found on the page with play and download buttons.</li>
+      <li>New tab grid with live previews, tab filter box, close all, reopen closed tab. No tab limit.</li>
+      <li>Browser tools: auto-scroll, eye-care filter, reader mode (dark/light/sepia, sans/serif), play in player, page screenshot, print/PDF, extract all links.</li>
+      <li>Site panel: encrypted connection, ads and trackers blocked counter, block ads, JavaScript, load images, desktop site, reader mode, view page source, save page offline, clear site cookies, copy link.</li>
+      <li>Other tools: read aloud, scan QR code, network log, resource sniffer (videos, audio, images, files, scripts), user-agent switch, find in page, orientation lock, text size, add to home screen, customise menu and bottom bar, saved pages, history, bookmarks, incognito tabs.</li>
+      <li>Password vault behind the phone lock with autofill, encrypted full backup and restore, profile name and avatar, Material You theming, English and Bengali, 4200+ ad and tracker host rules.</li>
+      <li>Existing 2.0 features stay: YouTube and media download up to 1080p, built-in video player (ExoPlayer: fit/fill, speed, audio tracks), background downloads, in-app update check.</li>
+    </ul>
+
+    <h3 style="margin-top:26px">2.0.0 — 4 December 2026</h3>
+    <ul class="clean">
+      <li>A password manager. The browser offers to save a password when you log in and puts a
+        small bar on login pages that fills the saved username and password with one tap. The
+        bar only shows where the page really has a password box; incognito tabs save and fill
+        nothing.</li>
+      <li>The saved-password list moved out of the menu and into Settings, and it asks for your
+        phone lock before it opens. Tabs behind it re-lock after a minute away.</li>
+      <li>Passwords are stored encrypted with an AES-256-GCM key kept in the Android Keystore,
+        and backups are protected with your own passphrase (PBKDF2 plus AES-GCM).</li>
+      <li>A profile row on top of the menu with your name and avatar, a settings screen for it,
+        and a switch that asks the display for its highest refresh rate.</li>
+      <li>The menu opens in its own window now: lighter rows, no shadow, and scrolling no longer
+        stutters against the page behind it.</li>
+      <li>The About screen lists the new features, and the web address, e-mail and source links
+        in it are tappable.</li>
+    </ul>
+
+    <h3 style="margin-top:26px">1.3.1 — 27 November 2026</h3>
+    <ul class="clean">
+      <li>The tab screen is now a grid of square cards, one picture of each page, two to a row.
+        A thin border frames every card and the active tab carries a thicker accent border.</li>
+      <li>Closing a tab no longer closes the tab screen; the grid stays open and refills.</li>
+      <li>When a download starts, pick the built-in downloader or a download app already on the
+        phone such as ADM. "Always use this" remembers the choice, and Settings has a download
+        manager row to change it later.</li>
+      <li>The player's progress bar only moves forward, so it no longer jumps ahead and back
+        while a video plays in landscape.</li>
+      <li>Swipes near the bottom control bar no longer start a seek or volume gesture by mistake.</li>
+    </ul>
+
+    <h3 style="margin-top:26px">1.3.0 — 26 November 2026</h3>
+    <ul class="clean">
+      <li>A video player is built in. Videos from websites and videos you downloaded open in
+        the app, playing MP4, WebM, MKV, MOV, HLS and DASH.</li>
+      <li>Swipe the left half for brightness, the right half for volume, sideways to scrub.</li>
+      <li>Fit, Fill and Stretch aspect ratios; 0.5x to 2x speed; audio track picker; mute;
+        hardware or software decoding, swappable mid-video.</li>
+      <li>A seek bar that shows buffered video and jumps exactly where you release it.</li>
+      <li>Videos hidden behind blob links are found by watching the page's own media requests.</li>
+      <li>Press and hold a link for copy link, copy link text, share, open in a new tab,
+        download, add to home, or play in the player.</li>
+      <li>Links open in a new tab by default, so adverts and popups cannot take over the page.</li>
+      <li>The browser starts in English everywhere, including the start page and the translate
+        popup, as before; Bengali stays one tap away in Settings.</li>
+    </ul>
+
+    <h3 style="margin-top:26px">1.2.6 — 19 November 2026</h3>
+    <ul class="clean">
+      <li>Download list opens media in the app and shows speed while a file is fetched.</li>
+      <li>Smaller fixed set of request headers, faster first paint on slow connections.</li>
+    </ul>
+
+    <p class="sub" style="margin-top:22px">3.0 is 2.9 MB. About 2 MB of that is the
+      ExoPlayer engine that arrived in 1.3.0; the rest of the app has barely changed size.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo-96.png" alt="" width="32" height="32">
+          Cryndal
+        </a>
+        <p>Small, fast Android apps from Cryndal Software. Free to download, open source where it can be.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Apps</h4>
+        <a href="browser.html">Cryndal Browser</a>
+        <a href="tube.html">Cryndal Tube</a>
+        <a href="files.html">Cryndal Files</a>
+        <a href="pdf.html">Cryndal PDF</a>
+      </div>
+      <div class="foot-col">
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/cryndal-software/cryndal-browser/releases" rel="noopener">All releases</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:contact.cryndal@gmail.com">contact.cryndal@gmail.com</a>
+        <a href="report.html">Report a bug</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Cryndal Software</span>
+      <span>Built without trackers. Hosted on Cloudflare Pages.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="shots-viewer" role="dialog" aria-modal="true" aria-label="Screenshot">
+  <img alt="">
+  <button type="button" class="lb-prev" data-step="-1" aria-label="Previous screenshot">&#8249;</button>
+  <button type="button" class="lb-next" data-step="1" aria-label="Next screenshot">&#8250;</button>
+  <button type="button" class="lb-close" data-close aria-label="Close">&#215;</button>
+  <span class="lb-count"></span>
+</div>
+<script>
+(function () {
+  var pics = Array.prototype.slice.call(document.querySelectorAll('.shots img'));
+  var box = document.getElementById('shots-viewer');
+  if (!pics.length || !box) return;
+  var big = box.querySelector('img');
+  var label = box.querySelector('.lb-count');
+  var at = 0;
+
+  function paint() {
+    var pic = pics[at];
+    big.src = pic.currentSrc || pic.src;
+    big.alt = pic.alt || '';
+    label.textContent = (at + 1) + ' / ' + pics.length;
+  }
+  function open(i) {
+    at = i; paint();
+    box.classList.add('on');
+    document.documentElement.style.overflow = 'hidden';
+  }
+  function close() {
+    box.classList.remove('on');
+    document.documentElement.style.overflow = '';
+    big.removeAttribute('src');
+  }
+  function step(by) {
+    at = (at + by + pics.length) % pics.length;
+    paint();
+  }
+
+  pics.forEach(function (pic, i) {
+    var hit = pic.closest('a') || pic;
+    hit.addEventListener('click', function (e) { e.preventDefault(); open(i); });
+  });
+
+  box.addEventListener('click', function (e) {
+    var el = e.target;
+    if (el === box || el.hasAttribute('data-close')) close();
+    else if (el.hasAttribute('data-step')) step(parseInt(el.getAttribute('data-step'), 10));
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!box.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') step(-1);
+    else if (e.key === 'ArrowRight') step(1);
+  });
+
+  var sx = 0, sy = 0, down = false;
+  box.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) return;
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY; down = true;
+  }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (!down) return;
+    down = false;
+    var dx = e.changedTouches[0].clientX - sx;
+    var dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+    else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) close();
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>

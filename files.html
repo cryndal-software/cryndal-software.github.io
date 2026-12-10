@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>/* Old app builds still open cryndal.pages.dev; send them to the real domain. */
+if (location.hostname === "cryndal.pages.dev") location.replace("https://cryndal.xyz" + location.pathname + location.search + location.hash);</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cryndal Files — powerful file manager with turbo Wi-Fi sharing</title>
+<meta name="description" content="Full file manager in 2.3 MB: storage and SD card, zip, 7z and RAR, APK inspector, plus turbo transfer over Wi-Fi Direct or a browser link. Free.">
+<meta name="author" content="Cryndal Software">
+<link rel="canonical" href="https://cryndal.xyz/files">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1020">
+<meta name="google-site-verification" content="tIF-3J-3fwVs4ZSwPdp_gmtNhUbtHkVPebz_ugqJgPI">
+<meta name="google-site-verification" content="VvvKrPlpBMTaPSt0qZbsMQRBtVzHeEQvF33vfzHtnF4">
+<meta name="google-site-verification" content="r2kxWTT2sOm3ROXs5WUh9Q0NoA5BQBhtzo25QAd4a1s">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="stylesheet" href="assets/style.css?v=4">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cryndal">
+<meta property="og:title" content="Cryndal Files — powerful file manager with turbo Wi-Fi sharing">
+<meta property="og:description" content="Browse, move, zip and inspect files, then send a whole folder to another phone over Wi-Fi Direct, hotspot or a PC browser. 2.3 MB, no ads.">
+<meta property="og:url" content="https://cryndal.xyz/files">
+<meta property="og:image" content="https://cryndal.xyz/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cryndal — big features in tiny Android apps">
+<meta name="twitter:image" content="https://cryndal.xyz/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Cryndal Files",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android 5.0+",
+  "softwareVersion": "2.0",
+  "fileSize": "2.3MB",
+  "description": "Powerful file manager in 2.3 MB: internal storage and SD card, zip, 7z and RAR, APK inspector, and turbo transfer over Wi-Fi Direct or a browser link.",
+  "url": "https://cryndal.xyz/files",
+  "downloadUrl": "https://github.com/cryndal-software/cryndal-files/releases/download/v2.0/CryndalFiles-2.0.apk",
+  "codeRepository": "https://github.com/cryndal-software/cryndal-files",
+  "license": "https://www.mozilla.org/en-US/MPL/2.0/",
+  "author": { "@type": "Organization", "name": "Cryndal Software", "url": "https://cryndal.xyz/" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Cryndal", "item": "https://cryndal.xyz/" },
+    { "@type": "ListItem", "position": 2, "name": "Apps", "item": "https://cryndal.xyz/#apps" },
+    { "@type": "ListItem", "position": 3, "name": "Cryndal Files", "item": "https://cryndal.xyz/files" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-96.png" alt="" width="32" height="32">
+      Cryndal
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#apps">Apps</a>
+      <a href="download.html">Download</a>
+      <a href="index.html#why">Why Cryndal</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="gh" href="https://github.com/cryndal-software/cryndal-files" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        Source
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Cryndal</a> / Cryndal Files</p>
+      <h1>Cryndal Files</h1>
+      <p>A full file manager that also moves files at full Wi-Fi speed: browse every folder, move, copy, zip and unzip 7z or RAR, inspect APKs, then send a whole folder to another phone over Wi-Fi Direct, the hotspot or a link you open in a PC browser — no cable, no cloud, no account.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="dl-box">
+        <img src="assets/files-icon.png" width="64" height="64" alt="" style="border-radius:16px" decoding="async">
+        <div class="dl-text">
+          <h3>Version 2.0</h3>
+          <p>Android 5.0 and newer · 2.3 MB · released 7 December 2026 · MPL-2.0</p>
+          <p class="mono">CryndalFiles-2.0.apk</p>
+        </div>
+        <a class="btn btn-primary" href="/files/download" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 21h16"/></svg>
+          Download APK
+        </a>
+      </div>
+
+      <div class="note" style="margin-top:18px">
+        <strong>Version 2.0</strong> is the big one: the send and receive side is rebuilt around Wi-Fi Direct, the local network and a browser link, QR codes join a transfer, there is an Apps screen, media categories, 7z and RAR support, Shizuku and root access, and the app now runs on Android 5.0. 2.3 MB, signed with the Cryndal release key, and it installs over 1.1. The release page has the full notes and the SHA-256.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Highlights</p>
+        <h2>The six things it does that most file managers do not</h2>
+        <p>Everything else is below, in order.</p>
+      </div>
+
+      <div class="hl-grid">
+        <div class="hl wide">
+          <span class="tag">Offline transfer</span>
+          <h3>Send a folder to the phone next to you, with no router and no account</h3>
+          <p>Three ways to move files between devices, all local, all free.</p>
+          <ul>
+            <li><strong>Wi-Fi Direct:</strong> the two phones pair directly. No router, no mobile data, no internet.</li>
+            <li><strong>Same Wi-Fi or hotspot:</strong> both phones on one network find each other and list themselves by name.</li>
+            <li><strong>Browser and QR:</strong> the sender starts a small page, the receiver scans the code or opens the address on a PC. Folders are zipped on the fly, so one link carries a whole folder.</li>
+            <li>The receiver accepts before anything is written, progress shows on both screens, and an existing name gets a number instead of being overwritten.</li>
+          </ul>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Root and Shizuku</span>
+          <h3>Reach <code>Android/data</code> and <code>Android/obb</code> without a PC</h3>
+          <p>Scoped storage stops most file managers at the door. With Shizuku running, or root, Cryndal Files walks in: private app folders, game OBB files, the system partition, with a real R/W or R/O check before it writes.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Archives</span>
+          <h3>Look inside an archive before you unpack it</h3>
+          <p>Zip, 7z and RAR open in place and extract to the folder you pick. Create a zip from a selection or a whole folder. Encrypted zips are listed, not decrypted.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">APK inspector</span>
+          <h3>Open an APK and read what is in it</h3>
+          <p>Package name, version, SDK range, permissions, components and the signing certificate, without installing anything. Pull the APK out of an installed app and share it, or hand it to the installer.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Apps</span>
+          <h3>Every installed app in one searchable list</h3>
+          <p>Size and version for each app, user apps only with a tap, sort by name or size, launch, inspect, back up the APK, or uninstall. Split APKs come out as a single package.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Editor</span>
+          <h3>A code editor that opens from the file list</h3>
+          <p>Kotlin, Java, Python, C++, HTML, JS, JSON, XML, Markdown and shell get syntax colouring, line numbers, find and replace, and a save that does not lose the file.</p>
+        </div>
+
+        <div class="hl">
+          <span class="tag">Size and privacy</span>
+          <h3>2.3 MB, Android 5.0 and up, nothing phoning home</h3>
+          <p>No ads, no analytics, no account, no cloud. The only outside request is the update check against GitHub, and transfers never leave your own network.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Screens</p>
+        <h2>What it looks like</h2>
+        <p>Same six screens as the README: home, bookmarks, send, receive, about, transfer.</p>
+      </div>
+      <div class="shots three gal">
+        <div class="shot"><img src="assets/shots/files-1.jpg" loading="lazy" alt="Home dashboard with storage, categories and shortcuts"></div>
+        <div class="shot"><img src="assets/shots/files-2.jpg" loading="lazy" alt="Bookmarks and quick access drawer"></div>
+        <div class="shot"><img src="assets/shots/files-3.jpg" loading="lazy" alt="Send screen with Wi-Fi Direct, Wi-Fi hotspot QR and browser mode"></div>
+        <div class="shot"><img src="assets/shots/files-4.jpg" loading="lazy" alt="Receive and pairing screen showing the device identity and instant QR"></div>
+        <div class="shot"><img src="assets/shots/files-5.jpg" loading="lazy" alt="About dialog with developer and project links"></div>
+        <div class="shot"><img src="assets/shots/files-6.jpg" loading="lazy" alt="File browser with the folders in internal storage"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What's new</p>
+        <h2>Everything in 2.0</h2>
+        <p>One release, the whole transfer side rewritten.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Wi-Fi Direct</h3>
+          <p>Two phones pair directly. No router, no mobile data, no account. The receiving phone appears in the list and one tap sends the files.</p>
+        </div>
+
+        <div class="card">
+          <h3>Same Wi-Fi</h3>
+          <p>Both phones on one network find each other by themselves. Manual IP entry is still there for networks that block discovery.</p>
+        </div>
+
+        <div class="card">
+          <h3>Browser link and QR</h3>
+          <p>The sending phone starts a small page with a QR code. Scan it or open the address on a PC. Folders are zipped on the fly, so one link carries a whole folder.</p>
+        </div>
+
+        <div class="card">
+          <h3>Apps screen</h3>
+          <p>Every installed app with its size and version. Search, sort, hide system apps, launch, share the APK, look inside it, or uninstall.</p>
+        </div>
+
+        <div class="card">
+          <h3>Archives and Shizuku</h3>
+          <p>Zip, 7z and RAR open and extract. With Shizuku or root, <code>Android/data</code> and <code>Android/obb</code> are reachable without a PC.</p>
+        </div>
+
+        <div class="card">
+          <h3>Android 5.0 and newer</h3>
+          <p>The minimum drops from API 24 to API 21, so the app reaches older phones. Media categories collect files from the whole storage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Features</p>
+        <h2>Files, and the awkward parts handled</h2>
+        <p>A to Z in one APK. No plugins, no subscriptions.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Every folder</h3>
+          <ul>
+            <li>Internal storage, SD card and the whole file system</li>
+            <li>List and grid view, sorted by name, size, date or type</li>
+            <li>Storage overview with free space at a glance</li>
+            <li>Root entries can be hidden if you never need them</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Moving things around</h3>
+          <ul>
+            <li>Copy, move, rename, delete and create folders</li>
+            <li>Multi-select with a selection bar for bulk actions</li>
+            <li>A clipboard that survives folder changes</li>
+            <li>Share to any app through the normal Android share sheet</li>
+            <li>A recycle bin, so a wrong delete can be undone</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Archives</h3>
+          <ul>
+            <li>Zip, 7z and RAR open and extract</li>
+            <li>Zip a selection, or a whole folder, into one file</li>
+            <li>Extract here, or into a folder you name</li>
+            <li>Open an archive and look inside before extracting</li>
+            <li>Encrypted zips are listed, not decrypted</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Looking inside files</h3>
+          <ul>
+            <li>Image thumbnails, larger tiles for pictures and audio</li>
+            <li>Full-screen image viewer with pinch zoom</li>
+            <li>Text viewer for logs, notes and config files</li>
+            <li>Code editor with syntax colouring and find and replace</li>
+            <li>APK inspector: manifest, components, certificate, dex</li>
+            <li>Opening unknown files hands them to the right app</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Finding things</h3>
+          <ul>
+            <li>Search inside the current folder</li>
+            <li>Bookmarks for the folders you actually use</li>
+            <li>Recent files from the last seven days</li>
+            <li>Categories for apps, audio, documents, images and video, collected from the whole storage</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Send and receive</h3>
+          <ul>
+            <li><strong>Wi-Fi Direct:</strong> two phones connect directly, no router or internet</li>
+            <li><strong>Same Wi-Fi or hotspot:</strong> find every phone running the app on the network</li>
+            <li><strong>Browser:</strong> open the address on a PC and download the files</li>
+            <li>QR codes start a transfer in one scan</li>
+            <li>Live progress on both phones, folders zipped on the fly</li>
+            <li>Files land in <code>Download/CryndalShare</code>, same names never overwritten</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Root and Shizuku</h3>
+          <ul>
+            <li>With Shizuku, no root needed for <code>Android/data</code> and <code>Android/obb</code></li>
+            <li>With root, the whole file system, system partitions included</li>
+            <li>Read/write or read-only is detected per mount</li>
+            <li>Works on Android 11 through 16</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Installed apps</h3>
+          <ul>
+            <li>Every app with its size, version and package name</li>
+            <li>Search by app name or package, user apps only with a tap</li>
+            <li>Sort by name or size</li>
+            <li>Launch, inspect, share the APK, back it up to Downloads, or uninstall</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Looks and privacy</h3>
+          <ul>
+            <li>Light, dark, or follow the system theme</li>
+            <li>No ads, no analytics, no account, no cloud</li>
+            <li>Transfers stay on your own network</li>
+            <li>The only outside call is the GitHub update check</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Updates</h3>
+          <ul>
+            <li>Looks for a newer release in the background on every launch</li>
+            <li>A dialog offers to download and install it</li>
+            <li>Installs over the old build; files and settings stay</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <div class="sec-head">
+        <p class="eyebrow">Install</p>
+        <h2>From download to open</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Get the file</h3>
+          <p>Tap Download APK, then the download button on the next page; <code>CryndalFiles-2.0.apk</code> saves straight from GitHub.</p>
+        </div>
+        <div class="step">
+          <h3>Allow the source</h3>
+          <p>Android warns about installs from outside the Play Store. Allow it for the app you downloaded with.</p>
+        </div>
+        <div class="step">
+          <h3>Grant storage access</h3>
+          <p>Open Cryndal Files and allow "All files access". Android 11 and newer needs it to manage every folder; the app opens the right Settings page.</p>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top:22px">
+        <strong>Sending to another phone?</strong> Both phones need Cryndal Files for Wi-Fi Direct and same-Wi-Fi transfers. Browser mode needs only a browser on the other side, so a PC or a phone without the app works too. Windows and macOS sometimes hide Wi-Fi Direct networks; use the same-Wi-Fi or browser mode there.
+      </div>
+
+      <div class="prose" style="margin-top:34px">
+        <h2>Requirements</h2>
+        <ul>
+          <li>Android 5.0 (API 21) or newer</li>
+          <li>"All files access" permission for full storage management</li>
+          <li>Wi-Fi Direct hardware for the direct mode; the other two modes work without it</li>
+        </ul>
+
+        <h2>Licence and source</h2>
+        <p>Cryndal Files is released under the Mozilla Public License 2.0. The source and the issue tracker are in <a href="https://github.com/cryndal-software/cryndal-files" rel="noopener">cryndal-software/cryndal-files</a>; it is a Kotlin and Compose project built with Gradle. Every source file carries the MPL header.</p>
+
+        <h2>Known limits</h2>
+        <ul>
+          <li>Wi-Fi Direct names and discovery differ between phone makers; both phones must keep the app open while connecting</li>
+          <li>Encrypted ZIP archives are listed but not decrypted</li>
+          <li>Writes to some Android system folders still need root</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo-96.png" alt="" width="32" height="32">
+          Cryndal
+        </a>
+        <p>Small, fast Android apps from Cryndal Software. Free to download, open source where it can be.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Apps</h4>
+        <a href="browser.html">Cryndal Browser</a>
+        <a href="tube.html">Cryndal Tube</a>
+        <a href="files.html">Cryndal Files</a>
+        <a href="pdf.html">Cryndal PDF</a>
+        <a href="https://github.com/cryndal-software?tab=repositories" rel="noopener">All repositories</a>
+      </div>
+      <div class="foot-col">
+        <h4>Project</h4>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/cryndal-software/cryndal-files/releases" rel="noopener">All releases</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="mailto:contact.cryndal@gmail.com">contact.cryndal@gmail.com</a>
+        <a href="report.html">Report a bug</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Cryndal Software</span>
+      <span>Built without trackers. Hosted on Cloudflare Pages.</span>
+    </div>
+  </div>
+</footer>
+</body>
+<script src="assets/gallery.js?v=3" defer></script>
+</html>
